@@ -72,3 +72,10 @@ Now Gary the cat lives in all of my repositories—feel free to dig around my pr
  | |     / _ \   | |  
  | |___ / ___ \  | |  
   \____/_/   \_\ |_|
+
+```
+
+### 📫 Find Me Around
+
+- **GitHub / YouTube / Instagram / TikTok:** `@FlopyHU` (`Flopy`)
+- **Reddit:** `u/DaMotoGuy`
