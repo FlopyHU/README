@@ -16,7 +16,7 @@ I'm an Electrical Engineering student at **Neumann János University (NJE GAMF)*
 - 🔊 **Custom Subwoofer Enclosures:** I design and build subwoofer boxes from the ground up—calculating enclosure volume, port area, tuning frequency, and cabin gain myself (yes, even when it rattles the whole Daewoo Lanos apart).
 - 💻 **Coding, AI & Intentional Vibecoding:** I learned C++ at uni (building things like `ee-core`) and actually understand how code, memory, and hardware work under the hood—so when I vibecode, I'm never doing it blindly. Honestly, as much as I hate AI creeping into simple everyday life, I love it when it comes to coding and engineering: using it to bounce ideas, debug, and figure out things in seconds that used to take days or weeks of digging through forums and datasheets.
 - ⚡ **Electronics, Robotics & 3D Printing:** Typical EE student life—messing with microcontrollers (ESP32, Raspberry Pi, Pico), sensors, robot cars, and running a multi-printer setup (`Thingiverse: FlopyHU`) to fabricate whatever parts my projects need.
-- 🎥 **Automotive Media & Production:** Co-building **Perfect Media Team** (`perfectmediateam.hu`), shooting automotive events like AMTS on my Pentax K-500 DSLR, and producing everything from garage build logs to full-scale video production.
+- 🎥 **Automotive Media & Production:** Co-building **Perfect Media Team** (`perfectmediateam.hu`), shooting automotive events like AMTS on my Pentax K-500 DSLR or ny SONY A7III, and producing everything from garage build logs to full-scale video production.
 
 ---
 
