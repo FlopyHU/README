@@ -40,8 +40,35 @@ I'm not a "stay in one lane" kind of engineer. I like understanding things from 
 
 ---
 
-### 📫 Find Me Around
+### 🐱 Meet Gary (The Accidental Repo Mascot)
 
-- **GitHub / YouTube / Instagram / TikTok:** `@FlopyHU` (`Flopy`)
-- **Reddit:** `u/DaMotoGuy`
-- Always down to talk about **2-stroke porting, car tuning, custom car audio, electronics, or random DIY engineering ideas.**
+Back when I first started on GitHub, I accidentally created an extra file in my `EE-Core` project. Instead of deleting it, I left it in as an Easter egg, named him **Gary**, and turned the mistake into a permanent feature.
+
+Now Gary the cat lives in all of my repositories—feel free to dig around my projects and find him:
+
+```text
+    /\_____/\
+   /  o   o  \
+  ( ==  ^  == )
+   )         (
+  (           )
+ ( (  )    (  ) )
+(__(__)___(__)__)
+
+   ____    _    ____  __   __
+  / ___|  / \  |  _ \ \ \ / /
+ | |  _  / _ \ | |_) | \ V / 
+ | |_|[ ]/ ___ \|  _ <   | |  
+  \____/_/   \_\_| \_\  |_|  
+
+  _____ _   _ _____ 
+ |_   _| | | | ____|
+   | | | |_| |  _|  
+   | | |  _  | |___ 
+   |_| |_| |_|_____|
+
+   ____    _    _____ 
+  / ___|  / \  |_   _|
+ | |     / _ \   | |  
+ | |___ / ___ \  | |  
+  \____/_/   \_\ |_|
